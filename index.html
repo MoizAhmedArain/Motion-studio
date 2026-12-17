@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MOTION STUDIO: AI for the cameras you already own</title>
+  <meta name="claude:search" content="MOTION STUDIO website for an AI video-surveillance startup in development. A cursive title writes itself over a live camera-tracking animation. Sections explain services, benefits, what makes it different with a before and after toggle, and where it can be used: banks, supermarkets, malls, housing societies, hospitals and restaurants. Black background, white text, one amber accent.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="hdr">
+    <div class="wrap nav">
+      <a class="logo" href="#top">Motion Studio</a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#different">Why different</a></li>
+        <li><a href="#uses">Where it works</a></li>
+      </ul>
+      <a class="btn" data-wa href="#contact">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+        </svg>
+        WhatsApp us
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <canvas id="cam" aria-hidden="true"></canvas>
+      <div class="hud"><i></i><span id="tc">REC 00:00:00 · CAM 01</span></div>
+      <div class="stage">
+        <h1 class="sr">MOTION STUDIO</h1>
+        <!-- the name writes itself in a cursive script -->
+        <svg viewBox="0 0 1000 300" aria-hidden="true">
+          <text class="name" x="500" y="205" text-anchor="middle">Motion Studio</text>
+          <path class="swash" d="M170 250 C 420 280, 640 232, 840 258"/>
+        </svg>
+        <div id="type" aria-live="polite"></div>
+        <div class="cta" id="cta">
+          <a class="btn" href="#services">Explore services</a>
+          <a class="btn ghost" data-wa href="#contact">Request a pilot</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>One AI layer. Six jobs done for your guards.</h2>
+        <p class="lead">Runs on the cameras you already have. Tap a service to see what it does.</p>
+        <div class="acc">
+          <details open>
+            <summary>Incident detection</summary>
+            <p>Finds people and vehicles in every feed and marks only real events, so nobody has to stare at screens all day.</p>
+          </details>
+          <details>
+            <summary>Zone and after-hours alerts</summary>
+            <p>Draw a zone on any camera. If someone enters a stockroom, vault corridor or closed area, an alert goes out with the clip.</p>
+          </details>
+          <details>
+            <summary>Loitering and dwell time</summary>
+            <p>Flags a person who stays at a counter, ATM or door much longer than normal. It describes the behavior and never accuses anyone.</p>
+          </details>
+          <details>
+            <summary>Crowd and queue alerts</summary>
+            <p>Warns when a checkout line, corridor or entrance gets too crowded, so staff can act before it becomes a problem.</p>
+          </details>
+          <details>
+            <summary>WhatsApp, SMS and siren alerts</summary>
+            <p>Short alerts in English and Urdu with the clip attached. Can also trigger alarms and door systems.</p>
+          </details>
+          <details>
+            <summary>Review timeline</summary>
+            <p>Every event is saved on a timeline. Find what happened at the gate at 2 AM in seconds, not hours.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <div class="wrap">
+        <h2>What your team gets.</h2>
+        <div class="grid3">
+          <article>
+            <h3>Fewer eyes on screens</h3>
+            <p>Guards respond to alerts instead of watching feeds for 24 hours.</p>
+          </article>
+          <article>
+            <h3>Faster answers</h3>
+            <p>Jump straight to an incident on the timeline instead of scrubbing hours of video.</p>
+          </article>
+          <article>
+            <h3>No new cameras</h3>
+            <p>Connect to the system you already installed and keep your investment.</p>
+          </article>
+          <article>
+            <h3>Private by design</h3>
+            <p>Video is processed on your own server. The cloud is used only to train our models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="different">
+      <div class="wrap">
+        <h2>What makes MOTION STUDIO different.</h2>
+        <div class="seg" role="tablist" aria-label="Compare">
+          <button role="tab" id="t0" aria-selected="true">Typical camera system</button>
+          <button role="tab" id="t1" aria-selected="false">With MOTION STUDIO</button>
+        </div>
+        <ul class="cmp" id="cmp"></ul>
+        <p class="note">Our target is fewer false alarms than built-in analytics. We will prove it in our pilot before promising numbers.</p>
+      </div>
+    </section>
+
+    <section id="uses">
+      <div class="wrap">
+        <h2>Where it can be used.</h2>
+        <p class="lead">Pick a place to see how it helps. Icons are illustrations, not customer logos.</p>
+        <div class="uses" role="tablist" aria-label="Places" id="tabs"></div>
+        <div class="panel" id="panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>From camera to alert in five steps.</h2>
+        <div class="flow">
+          <div><b>1</b><h3>Cameras</h3><p>Your existing system streams video.</p></div>
+          <div><b>2</b><h3>Detect and track</h3><p>People and vehicles are found and followed.</p></div>
+          <div><b>3</b><h3>Rules</h3><p>Zones, loitering and crowd rules decide what matters.</p></div>
+          <div><b>4</b><h3>Alert</h3><p>WhatsApp, SMS or siren with a short message.</p></div>
+          <div><b>5</b><h3>Review</h3><p>Open the saved clip on a timeline.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="progress">
+      <div class="wrap">
+        <h2>Honest status: we are building.</h2>
+        <p class="lead">No customers yet. Here is where the work stands.</p>
+        <div class="steps">
+          <div class="done"><b>&#10003;</b><span><h3>Research done</h3><p>Market, competitors, architecture and budget.</p></span></div>
+          <div class="now"><b>2</b><span><h3>Model training in progress</h3><p>Fine-tuning on cloud credits.</p></span></div>
+          <div><b>3</b><span><h3>Pilot planned</h3><p>One site, 4 to 8 cameras, running on-premises.</p></span></div>
+          <div><b>4</b><span><h3>Launch after the pilot works</h3><p>First paid sites through installer partners.</p></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Want a pilot at your site?</h2>
+        <p class="lead">Message us on WhatsApp and we will reply with next steps.</p>
+        <div class="cta show" style="justify-content:flex-start">
+          <a class="btn" data-wa href="#contact">WhatsApp us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">MOTION STUDIO, in development. Add team photos and names here when ready.</div>
+  </footer>
+
+  <div id="toast" role="status">WhatsApp link coming soon</div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
