@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MOTION STUDIO: AI for the cameras you already own</title>
+  <meta name="claude:search" content="MOTION STUDIO website for an AI video-surveillance startup in development. A cursive title writes itself over a live camera-tracking animation. Sections explain services, benefits, what makes it different with a before and after toggle, and where it can be used: banks, supermarkets, malls, housing societies, hospitals and restaurants. Black background, white text, one amber accent.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="hdr">
+    <div class="wrap nav">
+      <a class="logo" href="#top">Motion Studio</a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#different">Why different</a></li>
+        <li><a href="#uses">Where it works</a></li>
+      </ul>
+      <a class="btn" data-wa href="#contact">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+        </svg>
+        WhatsApp us
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <canvas id="cam" aria-hidden="true"></canvas>
+      <div class="hud"><i></i><span id="tc">REC 00:00:00 · CAM 01</span></div>
+      <img src="Motion Studio Security Logo Concepts.png" alt="Motion Studio logo" class="hero-logo">
+      <div class="stage">
+        <h1 class="sr">MOTION STUDIO</h1>
+        <!-- the name writes itself in a cursive script -->
+        <svg viewBox="0 0 1000 300" aria-hidden="true">
+          <text class="name" x="500" y="205" text-anchor="middle">Motion Studio</text>
+          <path class="swash" d="M170 250 C 420 280, 640 232, 840 258"/>
+        </svg>
+        <div id="type" aria-live="polite"></div>
+        <div class="cta" id="cta">
+          <a class="btn" href="#services">Explore services</a>
+          <a class="btn ghost" data-wa href="#contact">Request a pilot</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What it can do!</h2>
+        <p class="lead">Runs on the cameras you already have. Tap a service to see what it does.</p>
+        <div class="svc-grid">
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d1">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="1"/><path d="M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">01</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>Incident Detection</h3>
+              <p>Finds people and vehicles in every feed and marks only real events, so nobody has to stare at screens all day.</p>
+              <div class="svc-extra" id="svc-d1" hidden>
+                <span>Runs on your existing camera feeds and filters out shadows or routine background motion before notifying guards.</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d2">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">02</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>Zone and After-Hours Alerts</h3>
+              <p>Draw a zone on any camera. If someone enters a stockroom, vault corridor or closed area, an alert goes out with the clip.</p>
+              <div class="svc-extra" id="svc-d2" hidden>
+                <span>Set custom schedules per zone so restricted rooms trigger alerts only during closing hours or 24/7.</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d3">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">03</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>Loitering and Dwell Time</h3>
+              <p>Flags a person who stays at a counter, ATM or door much longer than normal. It describes the behavior and never accuses anyone.</p>
+              <div class="svc-extra" id="svc-d3" hidden>
+                <span>Tracks duration thresholds neutrally and hands guards the video context to verify in person.</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d4">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">04</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>Crowd and Queue Alerts</h3>
+              <p>Warns when a checkout line, corridor or entrance gets too crowded, so staff can act before it becomes a problem.</p>
+              <div class="svc-extra" id="svc-d4" hidden>
+                <span>Monitors occupancy and queue buildup at entrances, waiting areas, and counters during peak hours.</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d5">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/><path d="M4 2C2.8 3.7 2 5.7 2 8"/><path d="M22 8c0-2.3-.8-4.3-2-6"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">05</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>WhatsApp, SMS and Siren Alerts</h3>
+              <p>Short alerts in English and Urdu with the clip attached. Can also trigger alarms and door systems.</p>
+              <div class="svc-extra" id="svc-d5" hidden>
+                <span>Delivers concise bilingual notifications directly to on-duty guards and site managers within seconds.</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="svc-card">
+            <button type="button" class="svc-btn" aria-expanded="false" aria-controls="svc-d6">
+              <div class="svc-top">
+                <span class="svc-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                </span>
+                <span class="svc-meta">
+                  <span class="svc-num">06</span>
+                  <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </div>
+              <h3>Event Review Timeline</h3>
+              <p>Every event is saved on a timeline. Find what happened at the gate at 2 AM in seconds, not hours.</p>
+              <div class="svc-extra" id="svc-d6" hidden>
+                <span>All footage and indexed incident clips stay on your on-premises server for fast, private playback.</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <div class="wrap">
+        <h2>What your team gets.</h2>
+        <div class="grid3">
+          <article>
+            <h3>Fewer eyes on screens</h3>
+            <p>Guards respond to alerts instead of watching feeds for 24 hours.</p>
+          </article>
+          <article>
+            <h3>Faster answers</h3>
+            <p>Jump straight to an incident on the timeline instead of scrubbing hours of video.</p>
+          </article>
+          <article>
+            <h3>No new cameras</h3>
+            <p>Connect to the system you already installed and keep your investment.</p>
+          </article>
+          <article>
+            <h3>Private by design</h3>
+            <p>Video is processed on your own server. The cloud is used only to train our models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="different">
+      <div class="wrap">
+        <h2>What makes MOTION STUDIO different.</h2>
+        <div class="seg" role="tablist" aria-label="Compare">
+          <button role="tab" id="t0" aria-selected="true">Typical camera system</button>
+          <button role="tab" id="t1" aria-selected="false">With MOTION STUDIO</button>
+        </div>
+        <ul class="cmp" id="cmp"></ul>
+        <p class="note">Our target is fewer false alarms than built-in analytics. We will prove it in our pilot before promising numbers.</p>
+      </div>
+    </section>
+
+    <section id="uses">
+      <div class="wrap">
+        <h2>Where it can be used.</h2>
+        <p class="lead">Pick a place to see how it helps. Icons are illustrations, not customer logos.</p>
+        <div class="uses" role="tablist" aria-label="Places" id="tabs"></div>
+        <div class="panel" id="panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>From camera to alert in five steps.</h2>
+        <div class="flow">
+          <div><b>1</b><h3>Cameras</h3><p>Your existing system streams video.</p></div>
+          <div><b>2</b><h3>Detect and track</h3><p>People and vehicles are found and followed.</p></div>
+          <div><b>3</b><h3>Rules</h3><p>Zones, loitering and crowd rules decide what matters.</p></div>
+          <div><b>4</b><h3>Alert</h3><p>WhatsApp, SMS or siren with a short message.</p></div>
+          <div><b>5</b><h3>Review</h3><p>Open the saved clip on a timeline.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="progress">
+      <div class="wrap">
+        <h2>Honest status: we are building.</h2>
+        <p class="lead">No customers yet. Here is where the work stands.</p>
+        <div class="steps">
+          <div class="done"><b>&#10003;</b><span><h3>Research done</h3><p>Market, competitors, architecture and budget.</p></span></div>
+          <div class="now"><b>2</b><span><h3>Model training in progress</h3><p>Fine-tuning on cloud credits.</p></span></div>
+          <div><b>3</b><span><h3>Pilot planned</h3><p>One site, 4 to 8 cameras, running on-premises.</p></span></div>
+          <div><b>4</b><span><h3>Launch after the pilot works</h3><p>First paid sites through installer partners.</p></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Want a pilot at your site?</h2>
+        <p class="lead">Message us on WhatsApp and we will reply with next steps.</p>
+        <div class="cta show" style="justify-content:flex-start">
+          <a class="btn" data-wa href="#contact">WhatsApp us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">MOTION STUDIO, in development. Add team photos and names here when ready.</div>
+  </footer>
+
+  <div id="toast" role="status">WhatsApp link coming soon</div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
